@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "Nik-Browser": {
+      "command": "C:\\PATH\\TO\\nik-browser-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\PATH\\TO\\nik-browser-mcp\\run_server.py"
+      ],
+      "env": {
+        "MCP_BROWSER_CDP_URL": "http://127.0.0.1:9333",
+        "MCP_BROWSER_ALLOWED_ROOTS": "C:\\Users\\YOUR_NAME\\Desktop;C:\\Users\\YOUR_NAME\\Documents;C:\\Users\\YOUR_NAME\\Downloads",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

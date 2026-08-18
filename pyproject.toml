@@ -1,0 +1,13 @@
+[project]
+name = "nik-browser-mcp"
+version = "1.0.0"
+description = "Private Chromium browser automation and guarded file uploads for LM Studio and MCP clients"
+requires-python = ">=3.10"
+dependencies = [
+  "fastmcp>=3.4,<4",
+  "websocket-client>=1.8,<2",
+  "playwright>=1.55,<2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

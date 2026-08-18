@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+browser-profile/
+browser-runtime/
+screenshots/
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.key
+credentials.json
+*.backup
+*.tmp
